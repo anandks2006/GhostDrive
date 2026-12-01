@@ -88,8 +88,7 @@ Notes:
   passing runs compact.
 - `-p no:cacheprovider` disables writing `.pytest_cache` (keeps concurrent
   agents/sessions from tripping over each other's cache).
-- Expected runtime: **~1–2 minutes** for the full suite on a developer
-  machine (currently ~912 tests).
+- Runtime and collected test count vary with the checked-out revision, Python version, optional system dependencies, and platform. Treat CI for the exact commit as the authoritative recorded run; do not quote a test count or runtime from this guide as a current result.
 
 ## 3. Markers and collection
 
