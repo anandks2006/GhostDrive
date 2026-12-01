@@ -82,7 +82,7 @@ by the local app (see [Security Model](#security-model)).
 ```bash
 # Install Poetry, then project + backend/web extras
 pip install poetry
-poetry install --with backends,web
+poetry install
 
 # Run the test suite
 poetry run pytest tests/ -v
