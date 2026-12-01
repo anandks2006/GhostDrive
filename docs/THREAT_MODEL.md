@@ -507,8 +507,4 @@ production strength is a runtime property of `calibrate_argon2id()` +
 
 ---
 
-**Last verified against commit:** _«TODO: maintainers — this file was written
-against an uncommitted working tree; there is deliberately no hash here. After
-you verify each claim above against the code, replace this line with
-`Last verified against commit: <sha> (YYYY-MM-DD)»` and re-run
-`py -m pytest -q --no-header -p no:cacheprovider` (see `docs/TESTING.md`)._
+**Verification status (2026-12-01):** This threat model has not been re-audited end-to-end against a pinned commit during the current documentation cleanup. Its claim-to-test mapping and explicitly listed residual risks remain useful review material, but should not be represented as a fresh security verification. The suite was not run as part of this documentation-only change. Before a release, record the exact commit SHA, review each claim against the implementation, and run the platform CI/test commands in `docs/TESTING.md`.
